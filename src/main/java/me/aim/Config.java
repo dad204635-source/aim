@@ -14,6 +14,7 @@ public class Config {
     public boolean snowball = true;
     public boolean glow = true;
     public boolean message = true;
+    public boolean sideView = true;
 
     private static final Path FILE = FabricLoader.getInstance().getConfigDir().resolve("aimtrajectory.json");
     public static Config INSTANCE = load();
