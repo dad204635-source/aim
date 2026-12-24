@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "aimtrajectory",
+  "version": "1.0",
+  "name": "Aim Trajectory",
+  "description": "Траектория лука, жемчуга, яиц и снежков",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["me.aim.AimClient"],
+    "modmenu": ["me.aim.ModMenuHook"]
+  },
+  "mixins": ["aimtrajectory.mixins.json"],
+  "depends": { "minecraft": "1.21.10", "fabricloader": ">=0.17.0", "fabric-api": "*" },
+  "suggests": { "modmenu": "*" }
+}
